@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1448 1086" role="img" aria-labelledby="t d"><title id="t">自律性と社会性に基づく人工物・エージェントの4分類</title><desc id="d">左下は道具、左上はAIエージェント、右下は社会的エージェント、右上は自律型社会的エージェント。右上の一部をシン・エージェントとする。</desc><rect width="1448" height="1086" fill="white"/><g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif" fill="#152732"><text x="724" y="65" font-size="48" font-weight="700" text-anchor="middle">自律性と社会性に基づく人工物・エージェントの4分類</text><path d="M58 98H1390" stroke="#9aabb8" stroke-width="2"/><rect x="190" y="216" width="558" height="320" rx="26" fill="#e0effb"/><rect x="762" y="216" width="634" height="320" rx="26" fill="#e2f4e9"/><rect x="190" y="550" width="558" height="312" rx="26" fill="#edf1f5"/><rect x="762" y="550" width="634" height="312" rx="26" fill="#faece5"/><path d="M171 196V896H1382" fill="none" stroke="#596c7b" stroke-width="7" stroke-linejoin="round"/><path d="M171 182l-14 26h28z M1405 896l-28 -14v28z" fill="#596c7b"/><g font-size="46" font-weight="700"><text x="108" y="175">高</text><text x="108" y="964">低</text><text x="1350" y="964">高</text><text transform="translate(70 545) rotate(-90)" text-anchor="middle">タスク遂行の自律性</text><text x="782" y="993" text-anchor="middle">人が感じる社会性</text></g><g font-size="27" fill="#596c7b"><text transform="translate(126 545) rotate(-90)" text-anchor="middle">Functional Autonomy</text><text x="782" y="1040" text-anchor="middle">Attributed Sociality</text></g><g text-anchor="middle"><text x="469" y="340" font-size="58" font-weight="700">AIエージェント</text><text x="469" y="411" font-size="34">自律的に行動するAI</text><text x="469" y="474" font-size="28">例：Claude Code など</text><text x="469" y="670" font-size="58" font-weight="700">道具</text><text x="469" y="738" font-size="34">人が操作する道具的AI</text><text x="469" y="800" font-size="28">例：電卓、機械翻訳 など</text><text x="1079" y="670" font-size="52" font-weight="700">社会的エージェント</text><text x="1079" y="738" font-size="32">社会的相手として受け止められる存在</text><text x="1079" y="800" font-size="28">例：ぬいぐるみ、ELIZA など</text></g><text x="803" y="315" font-size="46" font-weight="700">自律型社会的</text><text x="803" y="370" font-size="46" font-weight="700">エージェント</text><text x="803" y="446" font-size="31">自律的に行動し、社会的相手</text><text x="803" y="488" font-size="31">として受け止められる存在</text><circle cx="1287" cy="318" r="94" fill="#d1f4df" stroke="#13755b" stroke-width="3" stroke-dasharray="9 8"/><g text-anchor="middle" fill="#075d48" font-weight="700" font-size="31"><text x="1287" y="311">シン・</text><text x="1287" y="350">エージェント</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-labelledby="title desc" font-family="Yu Gothic,Hiragino Sans,Noto Sans CJK JP,sans-serif" fill="#112f40" font-weight="700" text-anchor="middle">
+<title id="title">タスク遂行の自律性と人が感じる社会性による4分類</title>
+<desc id="desc">左下は道具、左上はAIエージェント、右下は社会的エージェント、右上は自律型社会的エージェント。右上の円はシン・エージェントを示す。</desc>
+<path fill="#dcecf9" d="M68 22H329V202H68Z"/>
+<path fill="#d7efe4" d="M336 22H622V202H336Z"/>
+<path fill="#e9edf1" d="M68 209H329V389H68Z"/>
+<path fill="#fbe6d6" d="M336 209H622V389H336Z"/>
+<path stroke="#365767" stroke-width="2.5" fill="none" d="M49 25l7-13 7 13M56 12V401H632l-13-7m13 7-13 7"/>
+<g font-size="23"><text transform="translate(32 208)rotate(-90)">タスク遂行の自律性</text>
+<text x="345" y="441">人が感じる社会性</text>
+<text x="198" y="110">AIエージェント</text>
+<text x="198" y="295">道具</text>
+<text x="479" y="295">社会的エージェント</text>
+<text x="423" y="121" font-size="21">自律型社会的</text>
+<text x="423" y="149" font-size="21">エージェント</text></g>
+<g font-size="17" font-weight="500"><text x="198" y="144">例：自動でバグを直すAI</text>
+<text x="198" y="331">例：電卓</text>
+<text x="479" y="331">例：話しかけたくなる人形</text></g>
+<circle cx="553" cy="91" r="61" fill="#00685a"/>
+<g font-size="17" fill="white"><text x="553" y="86">シン・</text><text x="553" y="109">エージェント</text></g>
+</svg>

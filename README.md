@@ -13,13 +13,13 @@
 
 2026年12月9日、スペシャルトラックおよび開催支援制度に採択されました。
 
-- [特設ページ](https://takahirotmr.github.io/Resonatics/jsai2027.html)
+- [特設ページ](https://takahirotmr.github.io/Resonatics/index.html#cfp)
 - [JSAI2027 大会公式サイト](https://conf.ai-gakkai.or.jp/jsai2027/)
 
 ## Research visions / 研究構想
 
-- **[Resonatics（レゾナティクス）](https://takahirotmr.github.io/Resonatics/resonatics.html)** — 主体が対象に対して持つ情動（A）・認知（C）・社会（S）の関わり方の構成と、その変化を探究する研究構想。
-- **[Shin-Agent（シン・エージェント）](https://takahirotmr.github.io/Resonatics/shin-agent.html)** — 高度な自律性と社会性を備え、人間が従来担ってきた社会的役割を自律的に引き受け、継続的な関係を形成し得るエージェントの将来像。
+- **[Resonatics（レゾナティクス）](https://takahirotmr.github.io/Resonatics/resonatics.html)** — 人とエージェントのやり取りを通じて生じるレゾナンス（共鳴）の原理を解明し、その測定・予測・設計を目指す学問領域。個人の判断や主体性から集団の役割、責任、規範の変容までを扱う。
+- **[Shin-Agent（シン・エージェント）](https://takahirotmr.github.io/Resonatics/shin-agent.html)** — AIエージェントの普及を機に、HAIが思い描いてきた未来像を改めて研究目標に据える。高度な自律性と社会性を備え、人間社会の一員として人が担ってきた役割を引き受け得るエージェントの将来像。
 
 ## Concept records / 構想記録
 
@@ -56,12 +56,12 @@ No open-source license is granted. Rights in the site materials remain with thei
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | ホーム・最新情報 |
+| `index.html` | 募集テーマ・発表申込・企画趣旨・企画セッション・提案者 |
 | `resonatics.html` | レゾナティクス |
 | `shin-agent.html` | シン・エージェント |
-| `jsai2027.html` | スペシャルトラック |
-| `members.html` | 研究構想メンバー |
+| `jsai2027.html` | 発表申込への転送 |
+| `members.html` | 提案者への転送 |
 | `assets/` | 共通CSS・JavaScript・図版 |
-| `organizers.html` | 旧開催情報URLからの転送 |
+| `organizers.html` | 提案者への転送 |
 
 静的HTML/CSS/JavaScriptによるGitHub Pagesサイトです。ビルド工程は不要です。大会の日程・企画内容等は正式決定に合わせて更新します。
