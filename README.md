@@ -56,12 +56,12 @@ No open-source license is granted. Rights in the site materials remain with thei
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | 募集テーマ・発表申込・企画趣旨・企画セッション・提案者 |
+| `index.html` | 募集分野・発表申込・企画趣旨・企画セッション・オーガナイザー |
 | `resonatics.html` | レゾナティクス |
 | `shin-agent.html` | シン・エージェント |
 | `jsai2027.html` | 発表申込への転送 |
-| `members.html` | 提案者への転送 |
+| `members.html` | オーガナイザーへの転送 |
 | `assets/` | 共通CSS・JavaScript・図版 |
-| `organizers.html` | 提案者への転送 |
+| `organizers.html` | オーガナイザーへの転送 |
 
 静的HTML/CSS/JavaScriptによるGitHub Pagesサイトです。ビルド工程は不要です。大会の日程・企画内容等は正式決定に合わせて更新します。

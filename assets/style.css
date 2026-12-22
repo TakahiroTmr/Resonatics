@@ -215,3 +215,40 @@ header nav{justify-content:space-between;width:100%;padding-top:7px}
 .vision h2{text-wrap:balance}
 .vision .back{width:fit-content}
 @media(max-width:780px){.vision .intro .back{margin-top:0}.vision .intro{padding-top:18px}}
+
+.fields{padding:0;margin:1.4em 0 0;list-style:none}
+.fields li{padding:15px 0;border-top:1px solid var(--rule)}
+.fields strong{display:block;color:var(--green);font-size:17px;margin-bottom:3px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px 1em}
+.vision .chapters{max-height:calc(100vh - 52px);overflow:auto}
+@media(max-width:960px),(max-height:540px){.vision .chapters{max-height:none}}
+
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:0 0 20px}
+.fields li{padding:12px 0;border-bottom:1px solid var(--rule);border-top:0;line-height:1.7}
+.fields li:nth-child(-n+2){border-top:2px solid var(--green)}
+.questions{padding:0 0 0 1.25em;margin:0}
+.questions li+li{margin-top:.85em}
+.questions li::marker{color:var(--accent)}
+.vision summary{cursor:pointer;color:var(--accent);font-weight:bold}
+.vision details{border-block:1px solid var(--rule);padding:14px 0}
+#program h3{border-top:1px solid var(--rule);padding-top:1em}
+@media(max-width:780px){
+header .wrap nav{display:grid;grid-template-columns:auto auto;gap:6px 14px;justify-content:start}
+.fields{display:block}.fields li:nth-child(2){border-top:0}
+}
+
+/* Reading layout */
+.vision{max-width:1160px}
+.prose,.text{line-height:1.82}
+.prose section>p+p,.text>p+p{margin-top:.42em}
+.prose section>p:not([class])+p:not([class]),.text>p:not([class])+p:not([class]){text-indent:1em}
+.vision section{padding-bottom:30px}
+.vision h2{margin-bottom:15px}
+@media(min-width:961px) and (min-height:541px){
+.reading{grid-template-columns:24% minmax(0,1fr);gap:4%}
+}
+@media(min-width:961px){
+#about,#exchange,#program,#topics,#cfp,#members{grid-template-columns:22% minmax(0,1fr);gap:3%}
+}
+@media(max-width:960px){.reading{max-width:800px}}
+@media(max-width:480px){.wrap{width:92%}.prose,.text{line-height:1.78}}
