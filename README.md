@@ -40,11 +40,6 @@
 | 坂本 孝丈 | 静岡大学 |
 | 内田 貴久 | 大阪大学 |
 
-## サイト構成
-
-本文は `index.html`、スタイルと図版は `assets/`、ブラウザ用アイコンは `favicon.ico` にあります。GitHub Pagesの公開元はリポジトリのルートです。
-
-構想の記録として、シン・エージェント（`shin-agent.html`）とレゾナティクス（`resonatics.html`）の解説ページも保存しています。募集ページからのリンクは設けていません。解説ページのスタイルは `assets/visions.css`、レゾナンスの状態を切り替える処理は `assets/site.js` にあります。
 
 ## Rights and citation
 
