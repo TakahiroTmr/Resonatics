@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 0 668 484" role="img" aria-labelledby="title desc" font-family="Yu Gothic,Hiragino Sans,Noto Sans CJK JP,sans-serif" fill="#112f40" font-weight="700" text-anchor="middle">
+<title id="title">タスク遂行の自律性と人が感じる社会性による4分類</title>
+<desc id="desc">左下は道具、左上はAIエージェント、右下は社会的エージェント、右上は自律型社会的エージェント。右上の円はシン・エージェントを示す。</desc>
+<path fill="#dcecf9" d="M68 22H329V202H68Z"/>
+<path fill="#d7efe4" d="M336 22H622V202H336Z"/>
+<path fill="#e9edf1" d="M68 209H329V389H68Z"/>
+<path fill="#fbe6d6" d="M336 209H622V389H336Z"/>
+<path stroke="#365767" stroke-width="2.5" fill="none" d="M49 25l7-13 7 13M56 12V401H632l-13-7m13 7-13 7"/>
+<g font-size="23"><text transform="translate(40 208)rotate(-90)">タスク遂行の自律性</text>
+<text x="345" y="436">人が感じる社会性</text>
+<g font-size="18" fill="#3f5867"><text transform="translate(10 208)rotate(-90)">（AIエージェント研究）</text><text x="345" y="465">（HAI・HRI研究）</text></g>
+<text fill="#164e78" x="198" y="110">AIエージェント</text>
+<text x="198" y="295">道具</text>
+<text fill="#83431e" x="479" y="295">社会的エージェント</text>
+<text x="423" y="121" font-size="21">自律型社会的</text>
+<text x="423" y="149" font-size="21">エージェント</text></g>
+<g font-size="17" font-weight="500"><text x="198" y="144">例：自動でバグを直すAI</text>
+<text x="198" y="331">例：電卓</text>
+<text x="479" y="331">例：話しかけたくなる人形</text></g>
+<circle cx="553" cy="91" r="60" stroke="#248272" stroke-width="2.5" fill="#f5fcf8"/>
+<g font-size="17" fill="#005c4f"><text x="553" y="86">シン・</text><text x="553" y="109">エージェント</text></g>
+</svg>
